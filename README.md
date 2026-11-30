@@ -128,3 +128,9 @@ Claude 网页版和桌面版、ChatGPT 的自定义连接器只收一个地址�
 
 - 同一套接口的 Python 和 curl 示例：<https://github.com/everyinfra/xiaohongshu-api>
 - Claude Code、Codex、Cursor 插件：<https://github.com/everyinfra/everyinfra-agent-plugins>
+
+<!-- company-info -->
+## Company
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+<!-- /company-info -->
