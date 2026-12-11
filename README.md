@@ -67,7 +67,7 @@ Example prompt: "Search Xiaohongshu for 露营装备, open the top 5 notes, and 
 | Kuaishou（快手） | `kuaishou` | 12 |
 | WeChat Channels（视频号） | `wechat_channels` | 5 |
 
-The full catalog (110 platforms, 718 actions) is public: <https://api.everyinfra.com/api/v1/social/catalog?compact=1>
+The full catalog (114 platforms, 816 actions) is public: <https://api.everyinfra.com/api/v1/social/catalog?compact=1>
 
 ### Price
 
