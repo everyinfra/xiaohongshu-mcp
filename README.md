@@ -36,7 +36,7 @@ Cursor and other clients that read `mcp.json` ([examples/mcp.json](examples/mcp.
 
 Custom connectors in Claude on the web and desktop, and ChatGPT, accept only a URL. Enter `https://api.everyinfra.com/mcp/all`, sign in to EveryInfra when asked, and allow access.
 
-Full steps: <https://everyinfra.com/en/mcp-server/xiaohongshu?utm_source=github&utm_medium=example_repo&utm_campaign=xiaohongshu-mcp>
+Full steps: <https://everyinfra.com/en/mcp-server/xiaohongshu?utm_source=github&utm_medium=example_repo&utm_campaign=xiaohongshu-mcp&utm_content=en_connect>
 
 ### What the agent can do on Xiaohongshu
 
@@ -71,7 +71,7 @@ The full catalog (114 platforms, 816 actions) is public: <https://api.everyinfra
 
 ### Price
 
-Billing is per call. Xiaohongshu actions start at $5.56 per 1,000 calls. Failed calls and empty results are not charged. Prices for every action: <https://everyinfra.com/en/xiaohongshu-api?utm_source=github&utm_medium=example_repo&utm_campaign=xiaohongshu-mcp>
+Billing is per call. Xiaohongshu actions start at $5.56 per 1,000 calls. Failed calls and empty results are not charged. Prices for every action: <https://everyinfra.com/en/xiaohongshu-api?utm_source=github&utm_medium=example_repo&utm_campaign=xiaohongshu-mcp&utm_content=en_pricing>
 
 ### Related
 
@@ -101,7 +101,7 @@ Cursor 等读取 `mcp.json` 的客户端见 [examples/mcp.json](examples/mcp.jso
 
 Claude 网页版和桌面版、ChatGPT 的自定义连接器只收一个地址：填 `https://api.everyinfra.com/mcp/all`，按提示登录 EveryInfra 并授权。
 
-完整步骤：<https://everyinfra.com/mcp-server/xiaohongshu?utm_source=github&utm_medium=example_repo&utm_campaign=xiaohongshu-mcp>
+完整步骤：<https://everyinfra.com/mcp-server/xiaohongshu?utm_source=github&utm_medium=example_repo&utm_campaign=xiaohongshu-mcp&utm_content=zh_section>
 
 ### 小红书能取什么
 
@@ -122,7 +122,7 @@ Claude 网页版和桌面版、ChatGPT 的自定义连接器只收一个地址�
 
 ### 价格
 
-按次计费，小红书的接口每 1,000 次 $5.56 起；失败和空结果不收费。每个接口的价格：<https://everyinfra.com/xiaohongshu-api?utm_source=github&utm_medium=example_repo&utm_campaign=xiaohongshu-mcp>
+按次计费，小红书的接口每 1,000 次 $5.56 起；失败和空结果不收费。每个接口的价格：<https://everyinfra.com/xiaohongshu-api?utm_source=github&utm_medium=example_repo&utm_campaign=xiaohongshu-mcp&utm_content=zh_pricing>
 
 ### 相关
 
