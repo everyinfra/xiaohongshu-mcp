@@ -118,7 +118,7 @@ Example prompt: "Search Xiaohongshu for 露营装备, open the top 5 notes, and 
 | Kuaishou（快手） | `kuaishou` | 12 |
 | WeChat Channels（视频号） | `wechat_channels` | 5 |
 
-The full catalog (121 platforms, 871 actions) is public: <https://api.everyinfra.com/api/v1/social/catalog?compact=1>
+The full catalog (121 platforms, 873 actions) is public: <https://api.everyinfra.com/api/v1/social/catalog?compact=1>
 
 ### Price
 
@@ -126,11 +126,14 @@ Billing is per call. Xiaohongshu actions start at $5.56 per 1,000 calls. Failed 
 
 ### Related
 
+- **Xiaohongshu 21-API Production Cookbook** (`comments_batch`, Pugongying `pgy_content_square`, 8 deep guides & video walkthrough): <https://github.com/everyinfra/xiaohongshu-api/blob/main/COOKBOOK.md>
 - Python and curl examples for the same API: <https://github.com/everyinfra/xiaohongshu-api>
+- Official n8n Node (`n8n-nodes-everyinfra@0.2.1`), LangChain (`langchain-everyinfra`), LlamaIndex (`llama-index-tools-everyinfra`) & CrewAI (`crewai-everyinfra`) integrations
 - Plugins for Claude Code, Codex and Cursor: <https://github.com/everyinfra/everyinfra-agent-plugins>
+- Xiaohongshu API Docs & Live Pricing: <https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1>
 
 <!-- company-info -->
 ## Company
 
-EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com/en/xiaohongshu-api](https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1)
 <!-- /company-info -->
