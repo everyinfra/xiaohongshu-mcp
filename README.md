@@ -46,7 +46,7 @@ Claude 网页版和桌面版、ChatGPT 的自定义连接器只收一个地址�
 
 ### 价格
 
-按次计费，小红书的接口每 1,000 次 $5.56 起，失败不收费。每个接口的价格：<https://everyinfra.com/xiaohongshu-api?utm_source=github&utm_medium=example_repo&utm_campaign=xiaohongshu-mcp&utm_content=zh_pricing>
+按次计费，小红书的接口每 1,000 次 $5.56 起，按调用次数美元计费，支持单 Key 消费上限与速率限制。每个接口的价格：<https://everyinfra.com/xiaohongshu-api?utm_source=github&utm_medium=example_repo&utm_campaign=xiaohongshu-mcp&utm_content=zh_pricing>
 
 ### 相关
 
@@ -122,15 +122,26 @@ The full catalog (121 platforms, 873 actions) is public: <https://api.everyinfra
 
 ### Price
 
-Billing is per call. Xiaohongshu actions start at $5.56 per 1,000 calls. Failed calls are not charged. Prices for every action: <https://everyinfra.com/en/xiaohongshu-api?utm_source=github&utm_medium=example_repo&utm_campaign=xiaohongshu-mcp&utm_content=en_pricing>
+Billing is per call. Xiaohongshu actions start at $5.56 per 1,000 calls. Set per-key USD spend caps and RPM limits in the console. Prices for every action: <https://everyinfra.com/en/xiaohongshu-api?utm_source=github&utm_medium=example_repo&utm_campaign=xiaohongshu-mcp&utm_content=en_pricing>
 
 ### Related
 
 - **Xiaohongshu 21-API Production Cookbook** (`comments_batch`, Pugongying `pgy_content_square`, 8 deep guides & video walkthrough): <https://github.com/everyinfra/xiaohongshu-api/blob/main/COOKBOOK.md>
 - Python and curl examples for the same API: <https://github.com/everyinfra/xiaohongshu-api>
-- Official n8n Node (`n8n-nodes-everyinfra@0.2.1`), LangChain (`langchain-everyinfra`), LlamaIndex (`llama-index-tools-everyinfra`) & CrewAI (`crewai-everyinfra`) integrations
+- Official n8n Node (`n8n-nodes-everyinfra@0.2.3`), LangChain (`langchain-everyinfra`), LlamaIndex (`llama-index-tools-everyinfra`) & CrewAI (`crewai-everyinfra`) integrations
 - Plugins for Claude Code, Codex and Cursor: <https://github.com/everyinfra/everyinfra-agent-plugins>
 - Xiaohongshu API Docs & Live Pricing: <https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1>
+
+<!-- ecosystem-shelf -->
+## Official EveryInfra Ecosystem (138 Platforms · 1,142 Structured APIs)
+
+- **Cloud CLI** (no local Chrome/cookies): [`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli) (`npx @everyinfra/cli` · `uvx --from everyinfra-cli everyinfra`)
+- **Dify Marketplace Official Plugin**: [EveryInfra on Dify Marketplace](https://marketplace.dify.ai/plugins/everyinfra/everyinfra)
+- **n8n Verified Community Node**: [`n8n-nodes-everyinfra@0.2.3`](https://github.com/everyinfra/n8n-nodes-everyinfra)
+- **Official Chrome Extension**: [EveryInfra on Chrome Web Store](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk)
+- **MCP Server & SDKs** (Node · Python · Go · Ruby · LangChain · CrewAI · LlamaIndex · Haystack · PydanticAI · OpenAI Agents · Vercel AI): [`everyinfra/everyinfra-agent-plugins`](https://github.com/everyinfra/everyinfra-agent-plugins)
+- **Full API Docs & Console**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-repo-xhsmcp-b1)
+<!-- /ecosystem-shelf -->
 
 <!-- company-info -->
 ## Company
