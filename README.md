@@ -118,7 +118,7 @@ Example prompt: "Search Xiaohongshu for 露营装备, open the top 5 notes, and 
 | Kuaishou（快手） | `kuaishou` | 12 |
 | WeChat Channels（视频号） | `wechat_channels` | 5 |
 
-The full catalog (121 platforms, 873 actions) is public: <https://api.everyinfra.com/api/v1/social/catalog?compact=1>
+The full catalog (156 platforms, 873 actions) is public: <https://api.everyinfra.com/api/v1/social/catalog?compact=1>
 
 ### Price
 
@@ -133,7 +133,7 @@ Billing is per call. Xiaohongshu actions start at $5.56 per 1,000 calls. Set per
 - Xiaohongshu API Docs & Live Pricing: <https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1>
 
 <!-- ecosystem-shelf -->
-## Official EveryInfra Ecosystem (138 Platforms · 1,142 Structured APIs)
+## Official EveryInfra Ecosystem (156 Platforms · 1,595 Structured APIs)
 
 - **Cloud CLI** (no local Chrome/cookies): [`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli) (`npx @everyinfra/cli` · `uvx --from everyinfra-cli everyinfra`)
 - **Dify Marketplace Official Plugin**: [EveryInfra on Dify Marketplace](https://marketplace.dify.ai/plugins/everyinfra/everyinfra)
