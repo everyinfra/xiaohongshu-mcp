@@ -4,6 +4,9 @@
 
 ## 中文
 
+> **⚡ 30 秒接入远程 MCP（23 项小红书同步接口 + 176 平台 / 1,820 项能力 + 17 种 AI 搜索 · 同步调用失败不收费）**  
+> [🔑 免费领 API Key (控制台)](https://everyinfra.com/app?ref=d1-xhsmcp-app-1227) · [⚡ 免注册秒买 Key ($10起)](https://everyinfra.com/prepaid?ref=d1-xhsmcp-pre-1227) · [🤖 MCP 接入指南](https://everyinfra.com/mcp-server?ref=d1-xhsmcp-mcp-1227) · [💲 透明美元价目](https://everyinfra.com/pricing?ref=d1-xhsmcp-prc-1227)
+
 小红书数据的远程 MCP 服务器。Claude、Cursor、Codex 等 MCP 客户端接上后，可以按关键词搜笔记、读笔记正文和评论、查博主主页。服务器由 EveryInfra 托管，本地不用装任何程序，不需要小红书账号和 Cookie，也不用开浏览器。
 
 同一个服务器还能取抖音、微博、B 站、快手、知乎、公众号、视频号的数据，一个地址、一把 API Key，当作中文社媒 MCP 用。
@@ -29,7 +32,7 @@ Claude 网页版和桌面版、ChatGPT 的自定义连接器只收一个地址�
 
 ### 小红书能取什么
 
-智能体先调 `everyinfra_list_capabilities` 读目录，再用 `everyinfra_call_api` 传 `platform: "xiaohongshu"` 和下面 21 个 action 之一：
+智能体先调 `everyinfra_list_capabilities` 读目录，再用 `everyinfra_call_api` 传 `platform: "xiaohongshu"` 和下面 23 个同步 action（含 `comments_batch` / `pgy_content_square` / `transcript`）之一：
 
 | action | 返回 |
 |---|---|
@@ -54,6 +57,9 @@ Claude 网页版和桌面版、ChatGPT 的自定义连接器只收一个地址�
 - Claude Code、Codex、Cursor 插件：<https://github.com/everyinfra/everyinfra-agent-plugins>
 
 ## English
+
+> **⚡ Connect Remote MCP in 30 Seconds (23 Sync Xiaohongshu APIs + 176 Platforms / 1,820 APIs + 17 AI Search Tools · Failed synchronous calls are not charged)**  
+> [🔑 Get API Key (Console)](https://everyinfra.com/app?ref=d1-xhsmcp-app-1227) · [⚡ Instant Prepaid Key ($10+)](https://everyinfra.com/en/prepaid?ref=d1-xhsmcp-pre-1227) · [🤖 MCP Server Setup](https://everyinfra.com/en/mcp-server?ref=d1-xhsmcp-mcp-1227) · [💲 Pricing (USD)](https://everyinfra.com/en/pricing?ref=d1-xhsmcp-prc-1227)
 
 A remote MCP server for Xiaohongshu (RedNote) data. Claude, Cursor, Codex and other MCP clients can search notes, read note text and comments, and look up creators. EveryInfra hosts the server, so there is nothing to install: no local browser, no Xiaohongshu account, no cookie.
 
@@ -128,16 +134,16 @@ Billing is per call. Xiaohongshu actions start at $5.56 per 1,000 calls. Set per
 
 - **Xiaohongshu 21-API Production Cookbook** (`comments_batch`, Pugongying `pgy_content_square`, 8 deep guides & video walkthrough): <https://github.com/everyinfra/xiaohongshu-api/blob/main/COOKBOOK.md>
 - Python and curl examples for the same API: <https://github.com/everyinfra/xiaohongshu-api>
-- Official n8n Node (`n8n-nodes-everyinfra@0.2.3`), LangChain (`langchain-everyinfra`), LlamaIndex (`llama-index-tools-everyinfra`) & CrewAI (`crewai-everyinfra`) integrations
+- Official n8n Node (`n8n-nodes-everyinfra@0.2.6`), LangChain (`langchain-everyinfra`), LlamaIndex (`llama-index-tools-everyinfra`) & CrewAI (`crewai-everyinfra`) integrations
 - Plugins for Claude Code, Codex and Cursor: <https://github.com/everyinfra/everyinfra-agent-plugins>
-- Xiaohongshu API Docs & Live Pricing: <https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1>
+- Xiaohongshu API Docs & Live Pricing: <https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-api-1227>
 
 <!-- ecosystem-shelf -->
-## Official EveryInfra Ecosystem (156 Platforms · 1,595 Structured APIs)
+## Official EveryInfra Ecosystem (176 Platforms · 1,820 Capabilities (Data APIs 156/1,751 + SEO / GEO 20/69) + 17 AI Search)
 
 - **Cloud CLI** (no local Chrome/cookies): [`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli) (`npx @everyinfra/cli` · `uvx --from everyinfra-cli everyinfra`)
 - **Dify Marketplace Official Plugin**: [EveryInfra on Dify Marketplace](https://marketplace.dify.ai/plugins/everyinfra/everyinfra)
-- **n8n Verified Community Node**: [`n8n-nodes-everyinfra@0.2.3`](https://github.com/everyinfra/n8n-nodes-everyinfra)
+- **n8n Verified Community Node**: [`n8n-nodes-everyinfra@0.2.6`](https://github.com/everyinfra/n8n-nodes-everyinfra)
 - **Official Chrome Extension**: [EveryInfra on Chrome Web Store](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk)
 - **MCP Server & SDKs** (Node · Python · Go · Ruby · LangChain · CrewAI · LlamaIndex · Haystack · PydanticAI · OpenAI Agents · Vercel AI): [`everyinfra/everyinfra-agent-plugins`](https://github.com/everyinfra/everyinfra-agent-plugins)
 - **Full API Docs & Console**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-repo-xhsmcp-b1)
@@ -146,5 +152,5 @@ Billing is per call. Xiaohongshu actions start at $5.56 per 1,000 calls. Set per
 <!-- company-info -->
 ## Company
 
-EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com/en/xiaohongshu-api](https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1)
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com/en/xiaohongshu-api](https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-api-1227)
 <!-- /company-info -->
