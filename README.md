@@ -4,7 +4,7 @@
 
 ## 中文
 
-> **⚡ 30 秒接入远程 MCP（23 项小红书同步接口 + 180 平台 / 1,835 项能力 + 17 种 AI 搜索 · 同步调用失败不收费）**  
+> **⚡ 30 秒接入远程 MCP（23 项小红书同步接口 + 182 平台 / 1,844 项能力 + 17 种 AI 搜索 · 同步调用失败不收费）**  
 > [🔑 免费领 API Key (控制台)](https://everyinfra.com/app?ref=d1-xhsmcp-app-1227) · [⚡ 免注册秒买 Key ($10起)](https://everyinfra.com/prepaid?ref=d1-xhsmcp-pre-1227) · [🤖 MCP 接入指南](https://everyinfra.com/mcp-server?ref=d1-xhsmcp-mcp-1227) · [💲 透明美元价目](https://everyinfra.com/pricing?ref=d1-xhsmcp-prc-1227)
 
 小红书数据的远程 MCP 服务器。Claude、Cursor、Codex 等 MCP 客户端接上后，可以按关键词搜笔记、读笔记正文和评论、查博主主页。服务器由 EveryInfra 托管，本地不用装任何程序，不需要小红书账号和 Cookie，也不用开浏览器。
@@ -58,7 +58,7 @@ Claude 网页版和桌面版、ChatGPT 的自定义连接器只收一个地址�
 
 ## English
 
-> **⚡ Connect Remote MCP in 30 Seconds (23 Sync Xiaohongshu APIs + 180 Platforms / 1,835 APIs + 17 AI Search Tools · Failed synchronous calls are not charged)**  
+> **⚡ Connect Remote MCP in 30 Seconds (23 Sync Xiaohongshu APIs + 182 Platforms / 1,844 APIs + 17 AI Search Tools · Failed synchronous calls are not charged)**  
 > [🔑 Get API Key (Console)](https://everyinfra.com/app?ref=d1-xhsmcp-app-1227) · [⚡ Instant Prepaid Key ($10+)](https://everyinfra.com/en/prepaid?ref=d1-xhsmcp-pre-1227) · [🤖 MCP Server Setup](https://everyinfra.com/en/mcp-server?ref=d1-xhsmcp-mcp-1227) · [💲 Pricing (USD)](https://everyinfra.com/en/pricing?ref=d1-xhsmcp-prc-1227)
 
 A remote MCP server for Xiaohongshu (RedNote) data. Claude, Cursor, Codex and other MCP clients can search notes, read note text and comments, and look up creators. EveryInfra hosts the server, so there is nothing to install: no local browser, no Xiaohongshu account, no cookie.
@@ -124,7 +124,7 @@ Example prompt: "Search Xiaohongshu for 露营装备, open the top 5 notes, and 
 | Kuaishou（快手） | `kuaishou` | 12 |
 | WeChat Channels（视频号） | `wechat_channels` | 5 |
 
-The full catalog (180 platforms, 1,835 capabilities) is public: <https://api.everyinfra.com/api/v1/social/catalog?compact=1>
+The full catalog (182 platforms, 1,844 capabilities) is public: <https://api.everyinfra.com/api/v1/social/catalog?compact=1>
 
 ### Price
 
@@ -139,7 +139,7 @@ Billing is per call. Xiaohongshu actions start at $5.56 per 1,000 calls. Set per
 - Xiaohongshu API Docs & Live Pricing: <https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-api-1227>
 
 <!-- ecosystem-shelf -->
-## Official EveryInfra Ecosystem (180 Platforms · 1,835 Capabilities (Data APIs 160/1,766 + SEO / GEO 20/69) + 17 AI Search)
+## Official EveryInfra Ecosystem (182 Platforms · 1,844 Capabilities (Data APIs 162/1,775 + SEO / GEO 20/69) + 17 AI Search)
 
 - **Cloud CLI** (no local Chrome/cookies): [`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli) (`npx @everyinfra/cli` · `uvx --from everyinfra-cli everyinfra`)
 - **Dify Marketplace Official Plugin**: [EveryInfra on Dify Marketplace](https://marketplace.dify.ai/plugins/everyinfra/everyinfra)
