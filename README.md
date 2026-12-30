@@ -1,5 +1,7 @@
 # 小红书 MCP（Xiaohongshu MCP）
 
+[![n8n Official Verified Node Partner](https://img.shields.io/badge/n8n-Verified%20Node%20Partner-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f)
+
 [中文](#中文) · [English](#english)
 
 ## 中文
