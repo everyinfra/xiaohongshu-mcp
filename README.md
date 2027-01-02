@@ -1,6 +1,9 @@
 # 小红书 MCP（Xiaohongshu MCP）
 
-<!-- V1_LIVE_DEMO_GIF_SLOT: awaiting verified real-gateway JSON + real latency + billing.charged_usd recording -->
+<p align="center">
+  <img src="assets/d1_xiaohongshu_mcp_readme_demo.gif" alt="真实线上调用录屏：POST api.everyinfra.com/api/v1/social (xiaohongshu/search, 9.74s, billing.charged_usd=0.005556)" width="100%">
+  <br><sub>真实网关录屏 · <code>POST https://api.everyinfra.com/api/v1/social</code> (<code>xiaohongshu/search</code> · <code>HTTP 200</code> · <code>9.74s</code> · <code>billing.charged_usd: 0.005556</code> · <code>req_c0ecf3f8e63f4075</code> · gif sha16 <code>3d5c3c4d0269138d</code>)</sub>
+</p>
 
 [中文](#中文) · [English](#english)
 
