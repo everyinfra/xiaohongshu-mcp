@@ -1,13 +1,15 @@
 # 小红书 MCP（Xiaohongshu MCP）
 
-[![n8n Official Verified Node Partner](https://img.shields.io/badge/n8n-Verified%20Node%20Partner-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f)
+<p align="center">
+  <img src="assets/d1_xiaohongshu_mcp_readme_demo.gif" alt="小红书 MCP 10 秒免 Cookie 实跑演示（搜索笔记、评论与博主主页，纯 USD 每千次 $5.56 起，同步调用失败不收费）" width="100%">
+</p>
 
 [中文](#中文) · [English](#english)
 
 ## 中文
 
-> **⚡ 30 秒接入远程 MCP（23 项小红书同步接口 + 184 平台 / 1,914 项能力 + 17 种 AI 搜索 · 同步调用失败不收费）**  
-> [🔑 免费领 API Key (控制台)](https://everyinfra.com/app?ref=d1-xhs-sec-0102) · [⚡ 免注册秒买 Key ($10起)](https://everyinfra.com/prepaid?ref=d1-xhs-sec-0102) · [🤖 MCP 接入指南](https://everyinfra.com/mcp-server?ref=d1-xhs-sec-0102) · [💲 透明美元价目](https://everyinfra.com/pricing?ref=d1-xhs-sec-0102)
+> **⚡ 30 秒接入小红书远程 MCP（23 项同步接口 · 每千次 `$5.56` 起 · 零月费 · 同步调用失败不收费 · 绝不转卖查询）**
+> [**⚡ 免注册 `$10` 秒拿 Key →**](https://everyinfra.com/prepaid?ref=d1-gh-xhsmcp-b1) · [**📕 小红书 MCP 专页 →**](https://everyinfra.com/mcp-server/xiaohongshu?ref=d1-gh-xhsmcp-b1) · [**💰 小红书透明报价 →**](https://everyinfra.com/xiaohongshu-api/pricing?ref=d1-gh-xhsmcp-b1) · [**🛠️ `461`/`xsec_token` 急救脚本 →**](examples/01_xiaohongshu_461_xsec_token_fix.py)
 
 小红书数据的远程 MCP 服务器。Claude、Cursor、Codex 等 MCP 客户端接上后，可以按关键词搜笔记、读笔记正文和评论、查博主主页。服务器由 EveryInfra 托管，本地不用装任何程序，不需要小红书账号和 Cookie，也不用开浏览器。
 
@@ -28,7 +30,10 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp --head
 
 Cursor 等读取 `mcp.json` 的客户端见 [examples/mcp.json](examples/mcp.json)。
 
-完整步骤：<https://everyinfra.com/mcp-server?ref=d1-xhs-sec-0102>
+完整步骤：<https://everyinfra.com/mcp-server/xiaohongshu?ref=d1-gh-xhsmcp-b1>
+- **免 Key 实时查价 & 零装包 CLI**：`curl -s "https://api.everyinfra.com/api/v1/social/catalog?platform=xiaohongshu"` ｜ `npx -y @everyinfra/cli`
+- **遇到小红书 `461` / `xsec_token` 失效？** 直接跑零依赖急救脚本：[`examples/01_xiaohongshu_461_xsec_token_fix.py`](examples/01_xiaohongshu_461_xsec_token_fix.py) / [`examples/01_xiaohongshu_461_xsec_token_fix.mjs`](examples/01_xiaohongshu_461_xsec_token_fix.mjs)（`--dry-run` 离线可验）
+
 
 ### 小红书能取什么
 
@@ -59,7 +64,7 @@ Cursor 等读取 `mcp.json` 的客户端见 [examples/mcp.json](examples/mcp.jso
 ## English
 
 > **⚡ Connect Remote MCP in 30 Seconds (23 Sync Xiaohongshu APIs + 184 Platforms / 1,914 APIs + 17 AI Search Tools · Failed synchronous calls are not charged)**  
-> [🔑 Get API Key (Console)](https://everyinfra.com/app?ref=d1-xhsmcp-app-1227) · [⚡ Instant Prepaid Key ($10+)](https://everyinfra.com/en/prepaid?ref=d1-xhsmcp-pre-1227) · [🤖 MCP Server Setup](https://everyinfra.com/en/mcp-server?ref=d1-xhsmcp-mcp-1227) · [💲 Pricing (USD)](https://everyinfra.com/en/pricing?ref=d1-xhsmcp-prc-1227)
+> [🔑 Get API Key (Console)](https://everyinfra.com/prepaid?ref=d1-gh-xhsmcp-b1) · [⚡ Instant Prepaid Key ($10+)](https://everyinfra.com/en/prepaid?ref=d1-gh-xhsmcp-b1) · [🤖 MCP Server Setup](https://everyinfra.com/en/mcp-server/xiaohongshu?ref=d1-gh-xhsmcp-b1) · [💲 Pricing (USD)](https://everyinfra.com/en/xiaohongshu-api/pricing?ref=d1-gh-xhsmcp-b1)
 
 A remote MCP server for Xiaohongshu (RedNote) data. Claude, Cursor, Codex and other MCP clients can search notes, read note text and comments, and look up creators. EveryInfra hosts the server, so there is nothing to install: no local browser, no Xiaohongshu account, no cookie.
 
@@ -91,7 +96,7 @@ Cursor and other clients that read `mcp.json` ([examples/mcp.json](examples/mcp.
 }
 ```
 
-Full steps: <https://everyinfra.com/en/mcp-server?ref=d1-xhs-sec-0102>
+Full steps: <https://everyinfra.com/en/mcp-server/xiaohongshu?ref=d1-gh-xhsmcp-b1>
 
 ### What the agent can do on Xiaohongshu
 
@@ -144,11 +149,11 @@ Billing is per call. Xiaohongshu actions start at $5.56 per 1,000 calls. Set per
 - **n8n Verified Community Node**: [`n8n-nodes-everyinfra@0.2.12`](https://github.com/everyinfra/n8n-nodes-everyinfra)
 - **Official Chrome Extension**: [EveryInfra on Chrome Web Store](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk)
 - **MCP Server & SDKs** (Node · Python · Go · Ruby · LangChain · CrewAI · LlamaIndex · Haystack · PydanticAI · OpenAI Agents · Vercel AI): [`everyinfra/everyinfra-agent-plugins`](https://github.com/everyinfra/everyinfra-agent-plugins)
-- **Full API Docs & Console**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-repo-xhsmcp-b1)
+- **Full API Docs & Console**: [everyinfra.com/en/docs](https://everyinfra.com/en/mcp-server/xiaohongshu?ref=d1-gh-xhsmcp-b1)
 <!-- /ecosystem-shelf -->
 
 <!-- company-info -->
 ## Company
 
-EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com/en/xiaohongshu-api](https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-api-1227)
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com/en/xiaohongshu-api](https://everyinfra.com/en/xiaohongshu-api/pricing?ref=d1-gh-xhsmcp-b1)
 <!-- /company-info -->
