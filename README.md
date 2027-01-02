@@ -1,8 +1,6 @@
 # 小红书 MCP（Xiaohongshu MCP）
 
-<p align="center">
-  <img src="assets/d1_xiaohongshu_mcp_readme_demo.gif" alt="小红书 MCP 10 秒免 Cookie 实跑演示（搜索笔记、评论与博主主页，纯 USD 每千次 $5.56 起，同步调用失败不收费）" width="100%">
-</p>
+<!-- V1_LIVE_DEMO_GIF_SLOT: awaiting verified real-gateway JSON + real latency + billing.charged_usd recording -->
 
 [中文](#中文) · [English](#english)
 
